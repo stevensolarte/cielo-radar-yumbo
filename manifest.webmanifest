@@ -1,0 +1,19 @@
+{
+  "name": "Cielo Radar Yumbo",
+  "short_name": "Cielo Radar",
+  "description": "Mapa del tiempo con datos reales para Yumbo, Cali y el Valle del Cauca (Colombia)",
+  "lang": "es-CO",
+  "dir": "ltr",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#050B1C",
+  "theme_color": "#050B1C",
+  "categories": ["weather", "travel", "utilities"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

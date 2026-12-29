@@ -1,0 +1,22 @@
+# Dependencias
+node_modules/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Variables de entorno
+.env
+.env.*
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Vercel (generado al desplegar)
+.vercel/
+
+# Registros
+*.log
